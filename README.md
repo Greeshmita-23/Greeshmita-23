@@ -3,32 +3,30 @@
 
 # 👋 Hi, I'm Greeshmita Bhogadi
 
-### 💻 Full Stack MERN Developer
-### ☁️ AWS Certified Cloud Practitioner | 🔐 Cybersecurity Enthusiast
+### Full Stack MERN Developer | AWS Certified Cloud Practitioner | Cybersecurity Enthusiast
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&size=22&duration=3000&pause=1000&center=true&vCenter=true&width=800&lines=Full+Stack+MERN+Developer;React.js+%7C+Node.js+%7C+Java;AWS+Certified+Cloud+Practitioner;Building+Scalable+Web+Applications;Open+to+Software+Development+Opportunities" alt="Animated introduction"/>
+**Building responsive applications · Exploring cloud technologies · Solving real-world problems**
 
-<br/><br/>
+<br/>
 
 <a href="https://github.com/Greeshmita-23">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
-&nbsp;&nbsp;
+&nbsp;
 <a href="https://www.linkedin.com/in/greeshmita-bhogadi">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 
-<br/><br/><br/>
+<br/><br/>
 
 <img src="https://komarev.com/ghpvc/?username=Greeshmita-23&style=flat-square&color=0891B2&label=PROFILE+VISITORS" alt="Profile visitors"/>
-
-<br/><br/>
 
 </div>
 
 ---
+
 
 ---
 
