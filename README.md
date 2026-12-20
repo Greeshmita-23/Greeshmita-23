@@ -1,37 +1,44 @@
 
+<!-- =============== ANIMATED PROFILE HEADER =============== -->
+
 <div align="center">
 
-# 👋 Hey there! I'm Greeshmita Bhogadi
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0F766E,100:0891B2&height=200&section=header&text=Greeshmita%20Bhogadi&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=FULL%20STACK%20MERN%20DEVELOPER&descSize=17&descAlignY=60&animation=fadeIn" alt="Animated profile banner"/>
 
-### 💻 Full Stack MERN Developer
-**☁️ AWS Certified Cloud Practitioner** &nbsp; | &nbsp; **🔐 Cybersecurity Enthusiast**
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=0891B2&center=true&vCenter=true&width=700&height=55&lines=Full+Stack+MERN+Developer;React.js+%7C+Node.js+%7C+MongoDB;AWS+Certified+Cloud+Practitioner;Cybersecurity+Enthusiast;Building+Scalable+Web+Applications" alt="Typing animation"/>
 
 <br/>
 
 <p>
-  <b>Turning ideas into functional web applications.</b><br/>
-  Passionate about building scalable solutions, exploring emerging technologies<br/>
-  and continuously growing as a software developer.
+  <b>Turning innovative ideas into meaningful digital experiences.</b>
+</p>
+
+<p>
+  Passionate about full stack development, cloud technologies<br/>
+  and building responsive real-world applications.
 </p>
 
 <br/>
 
 <a href="https://github.com/Greeshmita-23">
-  <img src="https://img.shields.io/badge/GitHub-Explore%20My%20Work-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/GITHUB-Explore%20My%20Work-161B22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 &nbsp;
 <a href="https://www.linkedin.com/in/greeshmita-bhogadi">
-  <img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  <img src="https://img.shields.io/badge/LINKEDIN-Connect%20With%20Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 
 <br/><br/>
 
 <img src="https://komarev.com/ghpvc/?username=Greeshmita-23&style=for-the-badge&color=0891B2&label=PROFILE+VIEWS" alt="Profile views"/>
 
+<br/><br/>
+
 </div>
 
 ---
-
 
 ---
 
