@@ -279,8 +279,6 @@ Explore my GitHub repositories for additional development projects, experiments 
 ---
 
 
----
-
 ## 07 / LET'S CONNECT
 
 <div align="center">
