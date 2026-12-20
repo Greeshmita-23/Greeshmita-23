@@ -292,27 +292,37 @@ I'm interested in connecting with developers, collaborating on meaningful projec
 
 <br/><br/>
 
-<a href="https://www.linkedin.com/in/greeshmita-bhogadi">
-<img src="https://img.shields.io/badge/LET'S_CONNECT_ON_LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/>
-</a>
-
-&nbsp;&nbsp;
-
-<a href="https://github.com/Greeshmita-23">
-<img src="https://img.shields.io/badge/EXPLORE_MY_GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore GitHub"/>
-</a>
-
-<br/><br/><br/>
-
-**BUILD WITH PURPOSE · LEARN CONTINUOUSLY · CREATE IMPACT**
-
-<br/><br/>
-
-<sub>Designed and maintained by Greeshmita Bhogadi</sub>
-
-<br/><br/>
-
-</div>
 
 ---
+
+## 07 / LET'S CONNECT
+
+<div align="center">
+
+### 🤝 Let's Connect & Collaborate
+
+<p>
+  I'm always interested in connecting with developers, sharing ideas,
+  collaborating on projects and exploring new opportunities in software development.
+</p>
+
+<br/>
+
+<a href="https://www.linkedin.com/in/greeshmita-bhogadi">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect%20With%20Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+&nbsp;
+<a href="https://github.com/Greeshmita-23">
+  <img src="https://img.shields.io/badge/GitHub-Explore%20My%20Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+
+<br/><br/>
+
+**BUILD · LEARN · INNOVATE · GROW**
+
+<br/>
+
+<sub>© 2026 Greeshmita Bhogadi | Built with passion for technology.</sub>
+
+</div>
 
