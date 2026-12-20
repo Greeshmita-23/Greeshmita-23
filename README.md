@@ -1,174 +1,187 @@
 
-# 👋 Hi, I'm Greeshmita Bhogadi!
+<!-- ================= PROFILE HEADER ================= -->
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1000&color=00D9FF&center=true&vCenter=true&width=750&lines=Full+Stack+MERN+Developer;React.js+%7C+Node.js+%7C+MongoDB;AWS+Certified+Cloud+Practitioner;Exploring+AI%2FML+%26+Cybersecurity;Building+Projects+That+Solve+Problems" alt="Typing animation" />
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="https://github.com/Greeshmita-23">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://www.linkedin.com/in/greeshmita-bhogadi">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:0F172A,50:164E63,100:06B6D4&text=GREESHMlTA%20BHOGADI&fontColor=FFFFFF&fontSize=42&fontAlignY=45&animation=fadeIn&desc=SOFTWARE%20DEVELOPER%20%7C%20FULL%20STACK%20DEVELOPER&descSize=15&descAlignY=65" width="100%" alt="Profile banner"/>
 
----
+<br/>
 
-## 💫 About Me
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=700&lines=Building+Scalable+Web+Applications;Full+Stack+MERN+Developer;Exploring+AI%2FML+%26+Cybersecurity;AWS+Certified+Cloud+Practitioner;Turning+Ideas+Into+Working+Solutions" alt="Typing animation"/>
 
-I'm a Computer Science graduate and aspiring software developer passionate about building responsive web applications and exploring emerging technologies.
+<br/><br/>
 
-- 💻 Full Stack MERN Developer
-- ☁️ AWS Certified Cloud Practitioner
-- 🔐 Interested in Cybersecurity and Machine Learning
-- 🚀 Enjoy building practical, user-focused applications
-- 🌱 Exploring Docker, Kubernetes, DevOps and CI/CD
-- 🎯 Open to Software Development and Full Stack Developer opportunities
-- 📍 India
+<a href="https://github.com/Greeshmita-23">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/greeshmita-bhogadi">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<img src="https://komarev.com/ghpvc/?username=Greeshmita-23&style=for-the-badge&color=0891B2&label=PROFILE+VIEWS"/>
+
+</div>
 
 ---
 
-## 🛠️ Tech Stack
+## `01` — About Me
+
+I'm a Computer Science graduate and aspiring Software Developer interested in building practical, scalable and user-focused software solutions.
+
+My interests span full-stack development, application development, machine learning and cybersecurity. I enjoy taking ideas from concept to implementation while continuously improving my technical skills.
+
+- 💻 **Focus:** Full Stack Web Development
+- ⚛️ **Frontend:** React.js, JavaScript, HTML, CSS
+- ⚙️ **Backend:** Node.js, Express.js, Python, Flask
+- 🗄️ **Databases:** MongoDB, MySQL, SQLite
+- ☁️ **Cloud:** AWS Certified Cloud Practitioner
+- 🔐 **Interests:** AI/ML, Cybersecurity and Cloud Technologies
+- 🎯 **Career Goal:** Software Development / Full Stack Development opportunities
+- 📍 **Location:** India
+
+---
+
+## `02` — Technical Skills
+
+<div align="center">
 
 ### Programming Languages
 
-<p>
-  <img src="https://skillicons.dev/icons?i=java,python,js,html,css" alt="Programming languages" />
-</p>
+<img src="https://skillicons.dev/icons?i=java,python,js,html,css&theme=dark" alt="Programming languages"/>
 
 ### Frontend Development
 
-<p>
-  <img src="https://skillicons.dev/icons?i=react,tailwind,vite" alt="Frontend technologies" />
-</p>
+<img src="https://skillicons.dev/icons?i=react,tailwind,vite&theme=dark" alt="Frontend technologies"/>
 
 ### Backend Development
 
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,flask" alt="Backend technologies" />
-</p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,flask&theme=dark" alt="Backend technologies"/>
 
 ### Databases
 
-<p>
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,sqlite" alt="Databases" />
-</p>
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,sqlite&theme=dark" alt="Database technologies"/>
 
-### Cloud & Development Tools
+### Cloud & Developer Tools
 
-<p>
-  <img src="https://skillicons.dev/icons?i=aws,docker,git,github,vscode" alt="Cloud and development tools" />
-</p>
+<img src="https://skillicons.dev/icons?i=aws,git,github,vscode&theme=dark" alt="Development tools"/>
+
+</div>
 
 ---
 
-## 🚀 Featured Projects
+## `03` — Featured Projects
 
-### 🛡️ SentinelAI – Network Intrusion Detection System
+### 🛡️ SentinelAI
+**AI-Powered Network Intrusion Detection System**
 
-An AI-powered network traffic classification application using a Random Forest machine learning model.
+A machine-learning-based application designed to classify network traffic and provide an interactive security monitoring dashboard.
 
-**Highlights**
-- Network traffic classification
-- Threat detection dashboard
-- Traffic analytics and visualizations
-- Prediction history and CSV export
+- Random Forest-based network traffic classification.
+- Traffic analytics and visualization dashboard.
+- Prediction history and CSV export.
+- Flask backend with React frontend.
 
-**Tech:** Python, Flask, React.js, Scikit-learn, SQLite
+**Technologies:** Python · Flask · React.js · Scikit-learn · SQLite
 
-🔗 [View Repository](https://github.com/Greeshmita-23/SentinelAI)
+[![Repository](https://img.shields.io/badge/VIEW_PROJECT-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Greeshmita-23/SentinelAI)
 
 ---
 
 ### 🌐 Personal Portfolio Website
+**Responsive Developer Portfolio**
 
-A responsive developer portfolio showcasing my skills, projects, certifications and professional profile.
+A personal portfolio website showcasing technical skills, projects and professional achievements through a responsive interface.
 
-**Tech:** React.js, Vite, Tailwind CSS, Framer Motion
+**Technologies:** React.js · Vite · Tailwind CSS · Framer Motion
 
-🔗 [Live Demo](https://portfolio-website-chi-flame-86.vercel.app/) | [Repository](https://github.com/Greeshmita-23/portfolio-website)
+[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-0891B2?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-website-chi-flame-86.vercel.app/)
+[![Repository](https://img.shields.io/badge/REPOSITORY-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Greeshmita-23/portfolio-website)
 
 ---
 
-### 🍔 FoodieHub – Full Stack MERN
+### 🍔 FoodieHub
+**Full Stack MERN Application**
 
-A food delivery application with restaurant management and ordering functionality.
+A full-stack food ordering application with features for managing food items and user orders.
 
-**Highlights:** Authentication, cart, favorites, reviews, orders and MongoDB integration.
+**Technologies:** MongoDB · Express.js · React.js · Node.js
 
-**Tech:** MongoDB, Express.js, React.js, Node.js
-
-🔗 [View Repository](https://github.com/Greeshmita-23/FoodieHub-v2)
+[![Repository](https://img.shields.io/badge/VIEW_PROJECT-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Greeshmita-23/FoodieHub-v2)
 
 ---
 
 ### 💊 SentinelRx
+**Privacy-Preserving Medication Adherence Project**
 
-A privacy-preserving healthcare application focused on medication adherence and machine learning.
+A project focused on machine learning, medication adherence and privacy-preserving approaches with security auditing and defense mechanisms.
 
-🔗 [View Repository](https://github.com/Greeshmita-23/SentinelRx)
+[![Repository](https://img.shields.io/badge/VIEW_PROJECT-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Greeshmita-23/SentinelRx)
 
 ---
 
 ### 🎓 Student Result Management System
 
-A student management application for handling academic records, attendance and results.
+An application for managing student academic records, attendance and result information.
 
-🔗 [View Repository](https://github.com/Greeshmita-23/Student-Result-Management-System)
-
----
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Greeshmita-23&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Greeshmita-23&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Greeshmita-23&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-</p>
+[![Repository](https://img.shields.io/badge/VIEW_PROJECT-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Greeshmita-23/Student-Result-Management-System)
 
 ---
 
-## 🏆 Certifications
+## `04` — GitHub Analytics
 
-- ☁️ AWS Certified Cloud Practitioner
-- 🌐 JNCIA-Junos
-- ☁️ Google Cloud Fundamentals
-- 🤖 Automation Anywhere Certified Essentials RPA Professional
+<div align="center">
 
----
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Greeshmita-23&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Greeshmita-23&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
 
-## 📚 Currently Learning
+<br/><br/>
 
-- Docker and Kubernetes
-- DevOps and CI/CD
-- Advanced Full Stack Development
-- System Design
-- Cloud Technologies
+<img width="70%" src="https://streak-stats.demolab.com?user=Greeshmita-23&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
+
+</div>
 
 ---
 
-## 🤝 Let's Connect!
+## `05` — Certifications
 
-I'm always interested in connecting with developers, exploring opportunities and collaborating on interesting projects.
+<div align="center">
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/greeshmita-bhogadi">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/Greeshmita-23">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</p>
+<img src="https://img.shields.io/badge/AWS-Certified%20Cloud%20Practitioner-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+<img src="https://img.shields.io/badge/Juniper-JNCIA--Junos-84B135?style=for-the-badge&logo=junipernetworks&logoColor=white"/>
+<img src="https://img.shields.io/badge/Google-Cloud%20Fundamentals-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white"/>
+<img src="https://img.shields.io/badge/Automation%20Anywhere-Certified%20Essentials-7B2CBF?style=for-the-badge"/>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Greeshmita-23&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
-</p>
+</div>
 
-<p align="center">
-  <strong>✨ Code. Learn. Build. Improve. Repeat. ✨</strong>
-</p>
+---
+
+## `06` — Current Focus
+
+- Building and improving full-stack applications.
+- Exploring machine learning and cybersecurity.
+- Strengthening backend development and database skills.
+- Learning cloud technologies and modern software development practices.
+- Improving problem-solving and software engineering fundamentals.
+
+---
+
+## `07` — Let's Connect
+
+I'm open to connecting with developers, collaborating on interesting projects and exploring opportunities in software development.
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/greeshmita-bhogadi">
+<img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://github.com/Greeshmita-23">
+<img src="https://img.shields.io/badge/Explore%20My%20GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+### *Build. Learn. Innovate. Repeat.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,100:0F172A&height=100&section=footer" width="100%" alt="Footer banner"/>
+
+</div>
