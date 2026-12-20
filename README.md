@@ -278,26 +278,6 @@ Explore my GitHub repositories for additional development projects, experiments 
 
 ---
 
-## 07 / LET'S CONNECT
-
-<br/>
-
-<div align="center">
-
-### Let's Build Something Meaningful Together! 🚀
-
-<br/>
-
-I'm interested in connecting with developers, collaborating on meaningful projects and exploring software development opportunities.
-
-<br/><br/>
-
-
----
-
-
----
-
 
 ---
 
