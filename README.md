@@ -1,27 +1,32 @@
 
 <div align="center">
 
-# 👋 Hi, I'm Greeshmita Bhogadi
+# 👋 Hey there! I'm Greeshmita Bhogadi
 
-### Full Stack MERN Developer | AWS Certified Cloud Practitioner | Cybersecurity Enthusiast
+### 💻 Full Stack MERN Developer
+**☁️ AWS Certified Cloud Practitioner** &nbsp; | &nbsp; **🔐 Cybersecurity Enthusiast**
 
 <br/>
 
-**Building responsive applications · Exploring cloud technologies · Solving real-world problems**
+<p>
+  <b>Turning ideas into functional web applications.</b><br/>
+  Passionate about building scalable solutions, exploring emerging technologies<br/>
+  and continuously growing as a software developer.
+</p>
 
 <br/>
 
 <a href="https://github.com/Greeshmita-23">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/GitHub-Explore%20My%20Work-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 &nbsp;
 <a href="https://www.linkedin.com/in/greeshmita-bhogadi">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  <img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=Greeshmita-23&style=flat-square&color=0891B2&label=PROFILE+VISITORS" alt="Profile visitors"/>
+<img src="https://komarev.com/ghpvc/?username=Greeshmita-23&style=for-the-badge&color=0891B2&label=PROFILE+VIEWS" alt="Profile views"/>
 
 </div>
 
