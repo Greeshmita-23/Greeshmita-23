@@ -1,24 +1,21 @@
 # 👋 Hey there! I'm Greeshmita Bhogadi
 
-<h3 align="center">💜 Full Stack MERN Developer | AWS Certified Cloud Practitioner | Cybersecurity Enthusiast</h3>
-
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&duration=3000&pause=1200&color=A855F7&center=true&vCenter=true&width=750&lines=Welcome+to+my+GitHub+Profile!;Building+Creative+Web+Applications;Turning+Ideas+Into+Reality;Always+Learning+and+Growing" alt="Typing introduction" />
+### Full Stack MERN Developer | AWS Certified Cloud Practitioner | Cybersecurity Enthusiast
 
-<br/><br/>
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=19&duration=3000&pause=1500&color=A99BBC&center=true&vCenter=true&width=650&height=35&lines=Welcome+to+my+GitHub+Profile!;Building+Creative+Web+Applications;Turning+Ideas+Into+Reality;Always+Learning+and+Growing" alt="Typing introduction"/>
 
 <a href="https://github.com/Greeshmita-23">
-<img src="https://img.shields.io/badge/GitHub-7E22CE?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GITHUB-17233D?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-&nbsp;
 <a href="https://www.linkedin.com/in/greeshmita-bhogadi">
-<img src="https://img.shields.io/badge/LinkedIn-9333EA?style=for-the-badge&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/LINKEDIN-A99BBC?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
-<br/><br/>
+<br/>
 
-<img src="https://komarev.com/ghpvc/?username=Greeshmita-23&label=PROFILE+VISITORS&color=A855F7&style=flat-square" />
+<img src="https://komarev.com/ghpvc/?username=Greeshmita-23&label=PROFILE+VISITORS&color=17233D&style=flat-square"/>
 
 </div>
 
@@ -41,31 +38,23 @@
 
 **Programming Languages**
 
-<img src="https://skillicons.dev/icons?i=java,python,js,html,css&theme=dark" />
-
-<br/><br/>
+<img src="https://skillicons.dev/icons?i=java,python,js,html,css&theme=dark"/>
 
 **Frontend Development**
 
-<img src="https://skillicons.dev/icons?i=react,tailwind,vite&theme=dark" />
-
-<br/><br/>
+<img src="https://skillicons.dev/icons?i=react,tailwind,vite&theme=dark"/>
 
 **Backend Development**
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,flask&theme=dark" />
-
-<br/><br/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,flask&theme=dark"/>
 
 **Databases**
 
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,sqlite&theme=dark" />
-
-<br/><br/>
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,sqlite&theme=dark"/>
 
 **Cloud & Developer Tools**
 
-<img src="https://skillicons.dev/icons?i=aws,git,github,vscode&theme=dark" />
+<img src="https://skillicons.dev/icons?i=aws,git,github,vscode&theme=dark"/>
 
 </div>
 
@@ -73,49 +62,147 @@
 
 ## 🚀 Featured Projects
 
+<div align="center">
+
+*Explore some of the projects I've designed and developed, showcasing my skills in full-stack development, AI and cybersecurity.*
+
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
 ### 🛡️ SentinelAI
+
 **AI-Powered Network Intrusion Detection System**
 
-- Machine learning-based network traffic classification.
-- Interactive security analytics dashboard.
-- Prediction history and CSV export.
+A machine-learning-based application designed to classify network traffic and provide security insights through an interactive dashboard.
+
+**Key Features**
+- Random Forest traffic classification.
+- BENIGN / Bot traffic predictions.
+- Interactive analytics dashboard.
+- Prediction history.
+- CSV export.
+
+**Technologies**
 
 `Python` `Flask` `React` `Scikit-learn` `SQLite`
 
-[Explore Project →](https://github.com/Greeshmita-23/SentinelAI)
+<br/>
+
+<a href="https://github.com/Greeshmita-23/SentinelAI">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-7C3AED?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+<td width="50%" valign="top">
 
 ### 🌐 Personal Portfolio
 
-Responsive portfolio showcasing my skills, projects and professional journey.
+**Developer Portfolio Website**
+
+A responsive personal portfolio showcasing technical skills, projects and professional achievements.
+
+**Key Features**
+- Responsive interface.
+- Component-based design.
+- Animated interactions.
+- Project showcase.
+
+**Technologies**
 
 `React` `Vite` `Tailwind CSS` `Framer Motion`
 
-[Live Demo →](https://portfolio-website-chi-flame-86.vercel.app/) | [Source Code →](https://github.com/Greeshmita-23/portfolio-website)
+<br/>
+
+<a href="https://portfolio-website-chi-flame-86.vercel.app/">
+<img src="https://img.shields.io/badge/LIVE_DEMO-9333EA?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+
+<a href="https://github.com/Greeshmita-23/portfolio-website">
+<img src="https://img.shields.io/badge/SOURCE_CODE-6D28D9?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
 
 ### 🍔 FoodieHub
 
-Full Stack MERN food ordering application.
+**Full Stack MERN Application**
 
+A food ordering application developed using the MERN stack.
+
+**Key Features**
 - User authentication.
 - Cart and favorites.
 - Reviews and orders.
 - MongoDB integration.
 
+**Technologies**
+
 `MongoDB` `Express` `React` `Node.js`
 
-[Explore Project →](https://github.com/Greeshmita-23/FoodieHub-v2)
+<br/>
+
+<a href="https://github.com/Greeshmita-23/FoodieHub-v2">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-7C3AED?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+<td width="50%" valign="top">
 
 ### 💊 SentinelRx
 
-Privacy-preserving medication adherence project incorporating machine learning and security mechanisms.
+**Privacy-Preserving Medication Adherence**
 
-[Explore Project →](https://github.com/Greeshmita-23/SentinelRx)
+A project focused on medication adherence using machine learning, privacy preservation, security auditing and defense mechanisms.
+
+**Technologies**
+
+`Machine Learning` `Cybersecurity` `Privacy`
+
+<br/>
+
+<a href="https://github.com/Greeshmita-23/SentinelRx">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-9333EA?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
 
 ### 🎓 Student Result Management System
 
-Application for managing student academic records, attendance and results.
+An application focused on managing student academic records, attendance and results, with reporting and visualization features.
 
-[Explore Project →](https://github.com/Greeshmita-23/Student-Result-Management-System)
+<br/>
+
+<a href="https://github.com/Greeshmita-23/Student-Result-Management-System">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-7C3AED?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+### 🚀 More Projects
+
+Explore my GitHub repositories for additional development projects, experiments and technical work.
+
+<br/>
+
+<a href="https://github.com/Greeshmita-23?tab=repositories">
+<img src="https://img.shields.io/badge/ALL_REPOSITORIES-6D28D9?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -123,9 +210,9 @@ Application for managing student academic records, attendance and results.
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Greeshmita-23&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1E1033&title_color=C084FC&icon_color=A855F7&text_color=E9D5FF" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Greeshmita-23&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A99BBC&icon_color=8290B0&text_color=E5E7EB&ring_color=A99BBC"/>
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Greeshmita-23&layout=compact&theme=tokyonight&hide_border=true&bg_color=1E1033&title_color=C084FC&text_color=E9D5FF" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Greeshmita-23&layout=compact&hide_border=true&bg_color=0D1117&title_color=A99BBC&text_color=E5E7EB"/>
 
 </div>
 
@@ -135,13 +222,13 @@ Application for managing student academic records, attendance and results.
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/AWS-Cloud%20Practitioner-A855F7?style=for-the-badge&logo=amazonaws&logoColor=white" />
+<img src="https://img.shields.io/badge/AWS-Cloud%20Practitioner-17233D?style=for-the-badge&logo=amazonaws&logoColor=A99BBC"/>
 
-<img src="https://img.shields.io/badge/Juniper-JNCIA--Junos-9333EA?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Juniper-JNCIA--Junos-A99BBC?style=for-the-badge&logoColor=white"/>
 
-<img src="https://img.shields.io/badge/Google-Cloud%20Fundamentals-7E22CE?style=for-the-badge&logo=googlecloud&logoColor=white" />
+<img src="https://img.shields.io/badge/Google-Cloud%20Fundamentals-17233D?style=for-the-badge&logo=googlecloud&logoColor=A99BBC"/>
 
-<img src="https://img.shields.io/badge/Automation%20Anywhere-Certified%20Essentials-A855F7?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Automation%20Anywhere-Certified%20Essentials-17233D?style=for-the-badge&logoColor=A99BBC"/>
 
 </div>
 
@@ -163,26 +250,19 @@ Application for managing student academic records, attendance and results.
 
 <div align="center">
 
-### 💜 Let's Build Something Meaningful Together!
+### Let's Build Something Meaningful Together!
 
-I'm always interested in connecting with developers, sharing ideas, collaborating on projects and exploring software development opportunities.
-
-<br/>
+I'm interested in connecting with developers, sharing ideas, collaborating on projects and exploring software development opportunities.
 
 <a href="https://www.linkedin.com/in/greeshmita-bhogadi">
-<img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-9333EA?style=for-the-badge&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-A99BBC?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
-
 <a href="https://github.com/Greeshmita-23">
-<img src="https://img.shields.io/badge/EXPLORE_MY_GITHUB-7E22CE?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/EXPLORE_MY_GITHUB-17233D?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-
-<br/><br/>
 
 **BUILD • LEARN • INNOVATE • GROW**
 
-<br/>
-
-*© 2026 Greeshmita Bhogadi | Built with 💜 and passion for technology.*
+*© 2026 Greeshmita Bhogadi | Built with passion for technology.*
 
 </div>
