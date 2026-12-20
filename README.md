@@ -1,31 +1,34 @@
 
-<!-- =====================================================
-     GREESHMlTA BHOGADI | PROFESSIONAL GITHUB PROFILE
-     Design: Minimal | Navy | Cyan | Developer Portfolio
-====================================================== -->
-
 <div align="center">
 
 # 👋 Hi, I'm Greeshmita Bhogadi
 
-### 💻 Full Stack MERN Developer | ☁️ AWS Certified Cloud Practitioner | 🔐 Cybersecurity Enthusiast
-
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&size=24&duration=3000&pause=1000&center=true&vCenter=true&width=800&lines=Full+Stack+MERN+Developer;React.js+%7C+Node.js+%7C+Java;AWS+Certified+Cloud+Practitioner;Building+Scalable+Web+Applications;Open+to+Software+Development+Opportunities" alt="Animated introduction"/>
+### 💻 Full Stack MERN Developer
+### ☁️ AWS Certified Cloud Practitioner | 🔐 Cybersecurity Enthusiast
 
 <br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&size=22&duration=3000&pause=1000&center=true&vCenter=true&width=800&lines=Full+Stack+MERN+Developer;React.js+%7C+Node.js+%7C+Java;AWS+Certified+Cloud+Practitioner;Building+Scalable+Web+Applications;Open+to+Software+Development+Opportunities" alt="Animated introduction"/>
+
+<br/><br/>
 
 <a href="https://github.com/Greeshmita-23">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
+&nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/greeshmita-bhogadi">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 
-<br/><br/>
+<br/><br/><br/>
 
 <img src="https://komarev.com/ghpvc/?username=Greeshmita-23&style=flat-square&color=0891B2&label=PROFILE+VISITORS" alt="Profile visitors"/>
 
+<br/><br/>
+
 </div>
+
+---
 
 ---
 
@@ -258,46 +261,58 @@ Explore my GitHub repositories for additional development projects, experiments 
 
 ---
 
+
 ## 06 / CURRENT FOCUS
 
-| Area | Focus |
+<br/>
+
+| Area | Current Focus |
 |:---|:---|
-| Full Stack Development | Building and improving web applications |
-| AI / Machine Learning | Exploring practical ML applications |
-| Cybersecurity | Understanding application and network security |
-| Cloud Computing | Developing cloud technology knowledge |
-| Software Engineering | Strengthening problem-solving and development fundamentals |
+| 💻 Full Stack Development | Building and improving web applications |
+| 🤖 AI / Machine Learning | Exploring practical ML applications |
+| 🔐 Cybersecurity | Understanding application and network security |
+| ☁️ Cloud Computing | Developing cloud technology knowledge |
+| ⚙️ Software Engineering | Strengthening problem-solving and development fundamentals |
+
+<br/><br/>
 
 ---
 
 ## 07 / LET'S CONNECT
 
+<br/>
+
 <div align="center">
+
+### Let's Build Something Meaningful Together! 🚀
+
+<br/>
 
 I'm interested in connecting with developers, collaborating on meaningful projects and exploring software development opportunities.
 
-<br/>
+<br/><br/>
 
 <a href="https://www.linkedin.com/in/greeshmita-bhogadi">
 <img src="https://img.shields.io/badge/LET'S_CONNECT_ON_LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/>
 </a>
 
+&nbsp;&nbsp;
+
 <a href="https://github.com/Greeshmita-23">
 <img src="https://img.shields.io/badge/EXPLORE_MY_GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore GitHub"/>
 </a>
 
-<br/><br/>
+<br/><br/><br/>
 
 **BUILD WITH PURPOSE · LEARN CONTINUOUSLY · CREATE IMPACT**
+
+<br/><br/>
+
+<sub>Designed and maintained by Greeshmita Bhogadi</sub>
+
+<br/><br/>
 
 </div>
 
 ---
 
-<div align="center">
-
-<sub>Designed and maintained by Greeshmita Bhogadi</sub>
-
-</div>
-
-<!-- END OF PROFILE README -->
