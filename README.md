@@ -295,6 +295,9 @@ I'm interested in connecting with developers, collaborating on meaningful projec
 
 ---
 
+
+---
+
 ## 07 / LET'S CONNECT
 
 <div align="center">
@@ -321,6 +324,11 @@ I'm interested in connecting with developers, collaborating on meaningful projec
 **BUILD · LEARN · INNOVATE · GROW**
 
 <br/>
+
+<sub>© 2026 Greeshmita Bhogadi | Built with passion for technology.</sub>
+
+</div>
+
 
 <sub>© 2026 Greeshmita Bhogadi | Built with passion for technology.</sub>
 
