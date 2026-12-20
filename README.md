@@ -274,7 +274,7 @@ Explore my GitHub repositories for additional development projects, experiments 
 | ☁️ Cloud Computing | Developing cloud technology knowledge |
 | ⚙️ Software Engineering | Strengthening problem-solving and development fundamentals |
 
-<br/><br/>
+<br/>
 
 ---
 
